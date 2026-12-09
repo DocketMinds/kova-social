@@ -1,5 +1,8 @@
 [
   {"name": "test-story", "kind": "story", "theme": "teal",
    "title": "Is Kova free?", "body": "Yes. Chatting with Kova costs nothing. You only use your normal WhatsApp data.",
-   "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital."}
+   "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital."},
+  {"name": "test-post", "kind": "post", "theme": "ivory", "eyebrow": "Harmattan tip",
+   "title": "Dry air, dusty days", "bullets": ["Drink water often", "Keep your nose and lips moisturised"],
+   "footer": "Kova is not a doctor."}
 ]
