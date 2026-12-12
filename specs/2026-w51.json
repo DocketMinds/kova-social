@@ -1,0 +1,103 @@
+[
+ {
+  "name": "w51-story-mon-pharmacy",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "December don land",
+  "title": "Which pharmacy dey near you?",
+  "body": "Share your location or just type your area for Kova. Spelling no matter. Kova go show you pharmacies and clinics close to you.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w51-story-tue-harmattan",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Harmattan don land",
+  "title": "Catarrh? Cough wey no gree go?",
+  "body": "Tell Kova how you feel on WhatsApp. Kova go first check if you need to go hospital now, then show you clinics near you.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w51-story-wed-number",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Before the December rush",
+  "title": "Save Kova's number now",
+  "body": "+234 810 429 4505",
+  "bullets": [
+   "Free on WhatsApp",
+   "Any time, day or night",
+   "English or Pidgin"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w51-story-thu-visitor-pharmacy",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Home for the holidays?",
+  "title": "Find a pharmacy where you're staying",
+  "body": "New area, no idea where anything is? Share your location or type the area name, and Kova lists pharmacies and clinics nearby.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w51-story-fri-visitor-fever",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Just landed for Christmas?",
+  "title": "Feeling feverish? Don't guess.",
+  "body": "Tell Kova how you feel. It checks first for signs you need care right away, then helps you find a clinic near you.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w51-story-sat-drugcheck",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Christmas market run?",
+  "title": "Check that drug before you pay",
+  "body": "Type the NAFDAC number or snap the pack. Kova go show you if e dey NAFDAC register. E no fit prove say the pack na original, so buy from trusted pharmacy and ask pharmacist about dose.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w51-story-sun-family",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Before everybody travel",
+  "title": "Put Kova for Mama phone too",
+  "body": "Send Kova's number to your family WhatsApp group. Free, any time, for English or Pidgin.",
+  "bullets": [
+   "+234 810 429 4505"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w51-post-wed-save-number",
+  "kind": "post",
+  "theme": "ivory",
+  "eyebrow": "December don land",
+  "title": "Save Kova's number before the rush",
+  "body": "Owambe, traffic, travel, crossover. If you or your people no feel well, Kova is one WhatsApp chat away.",
+  "bullets": [
+   "+234 810 429 4505",
+   "Free, any time",
+   "English or Pidgin"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w51-poll-tue-jollof",
+  "kind": "poll",
+  "theme": "teal",
+  "eyebrow": "Owambe season",
+  "title": "Jollof or fried rice at the owambe?",
+  "footer": "Kova: free health guidance on WhatsApp. Link in bio."
+ },
+ {
+  "name": "w51-poll-thu-fever-quiz",
+  "kind": "poll",
+  "theme": "ivory",
+  "eyebrow": "Myth or fact?",
+  "title": "Every fever na malaria?",
+  "footer": "Answer drops in our Reel on Friday. Kova is not a doctor. Emergency: call 112."
+ }
+]
