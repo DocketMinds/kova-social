@@ -14,6 +14,20 @@
   "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
  },
  {
+  "name": "sun-faq-dec13-no-emergency-v2",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "You asked",
+  "title": "Need an emergency to use Kova?",
+  "body": "No. Message Kova any time.",
+  "bullets": [
+   "Check a symptom",
+   "Find a pharmacy near you",
+   "Check a drug"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
   "name": "sun-faq-dec20-private",
   "kind": "story",
   "theme": "teal",
