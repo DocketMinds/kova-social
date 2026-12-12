@@ -1,0 +1,29 @@
+[
+ {
+  "name": "sun-faq-dec13-no-emergency",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "You asked",
+  "title": "Do I need an emergency to use Kova?",
+  "body": "No. Message Kova any time, for anything health-related.",
+  "bullets": [
+   "Check a symptom",
+   "Find a pharmacy or clinic near you",
+   "Check a drug's NAFDAC number"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "sun-faq-dec20-private",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "You asked",
+  "title": "Is my chat with Kova private?",
+  "body": "Questions about sexual health, pregnancy and mental health are never linked to your number. Ask freely.",
+  "bullets": [
+   "Free on WhatsApp",
+   "English or Pidgin"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ }
+]
