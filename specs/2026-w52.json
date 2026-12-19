@@ -1,0 +1,106 @@
+[
+ {
+  "name": "w52-story-mon-ijgb-cousin",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Family don land from abroad?",
+  "title": "Your IJGB cousin no know where pharmacy dey",
+  "body": "Show am Kova. Make e share location or type the area, and Kova go show pharmacies and clinics close by.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w52-story-tue-harmattan-tips",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Harmattan tips",
+  "title": "Dust everywhere? Take care of your body",
+  "bullets": [
+   "Drink water well well",
+   "Moisturise nose and lips",
+   "Asthma? Keep inhaler close"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w52-story-wed-visitor-water",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Visiting for the holidays?",
+  "title": "Eat and drink safely",
+  "bullets": [
+   "Bottled or treated water",
+   "Skip ice if you're unsure",
+   "Skip raw salads if you're unsure"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w52-story-thu-owambe-drinks",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Christmas Eve owambe?",
+  "title": "Enjoy am, but sense dey",
+  "bullets": [
+   "Chop before you drink",
+   "Drink water in between",
+   "No drink and drive"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w52-story-fri-christmas",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Merry Christmas from Kova",
+  "title": "Kova dey open today too",
+  "body": "Christmas Day, middle of the night, any time. If you or your people no feel well, message Kova on WhatsApp. Emergency? Call 112.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w52-story-sat-visitor-malaria",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Back home for the holidays?",
+  "title": "Malaria is a real risk for returning visitors",
+  "body": "See a doctor about antimalarials, and use nets and repellent.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w52-story-sun-road",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Travelling back after Christmas?",
+  "title": "Save Kova for road",
+  "body": "If you no feel well for road, Kova fit help you find pharmacy or clinic for the next town. Accident or emergency? Call 112.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w52-post-wed-protect-body",
+  "kind": "post",
+  "theme": "teal",
+  "eyebrow": "Owambe season",
+  "title": "Enjoy the party, protect your body",
+  "bullets": [
+   "Party food wey sit for heat for hours fit cause food poisoning",
+   "Chop before you drink, drink water in between",
+   "No drink and drive"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w52-poll-tue-ijgb-days",
+  "kind": "poll",
+  "theme": "ivory",
+  "eyebrow": "IJGB season",
+  "title": "IJGB: how many days you dey stay?",
+  "footer": "Kova: free health guidance on WhatsApp. Link in bio."
+ },
+ {
+  "name": "w52-poll-thu-jollof-quiz",
+  "kind": "poll",
+  "theme": "teal",
+  "eyebrow": "Quiz time",
+  "title": "Party jollof wey don sit for heat since morning. E still safe?",
+  "footer": "Answer drops in our Reel on Friday. Kova is not a doctor. Emergency: call 112."
+ }
+]
