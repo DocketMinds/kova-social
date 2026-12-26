@@ -1,0 +1,125 @@
+[
+ {
+  "name": "w53-story-mon-breast-changes",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Noticed a change in your breast?",
+  "title": "Many lumps are not cancer. Only a doctor can tell",
+  "body": "Tell Kova what you noticed. It tells you how soon to see a doctor. Free on WhatsApp.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w53-story-tue-skin-rash",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Harmattan skin?",
+  "title": "Skin rash? Check it on Kova",
+  "body": "Kova asks a few short questions, then tells you what to watch for and when to see someone.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w53-story-wed-crowd-numbers",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Crossing over in a big crowd?",
+  "title": "Save these numbers before you go",
+  "bullets": [
+   "112 for emergencies",
+   "Kova: +234 810 429 4505",
+   "Your people's numbers"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w53-story-thu-no-drink-drive",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Crossover night",
+  "title": "Never drink and drive",
+  "body": "Eat before you drink and drink water in between. Plan your ride home before the party starts.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w53-story-fri-new-year",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Happy New Year from Kova",
+  "title": "Kova is open today too",
+  "body": "New Year's Day, middle of the night, any time. Feeling unwell? Message Kova on WhatsApp. Emergency? Call 112.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w53-story-sat-faq-right-care",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "You asked",
+  "title": "How does Kova find the right care?",
+  "bullets": [
+   "First: danger signs",
+   "Next: what care fits",
+   "Then: care near you"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w53-story-sun-back-to-work",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Back to work tomorrow?",
+  "title": "Feeling unwell after the holidays?",
+  "body": "Check a symptom on Kova: headache, fever, belle pain, cough or cold, purging and more. Free on WhatsApp.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w53-post-wed-crossover-checklist",
+  "kind": "post",
+  "theme": "ivory",
+  "eyebrow": "Crossover night checklist",
+  "title": "Cross over safely",
+  "bullets": [
+   "Eat before you drink",
+   "Drink water in between",
+   "Never drink and drive",
+   "More than a hangover? Confusion, vomiting that won't stop, slow or irregular breathing, or can't be woken: call 112 or go to hospital"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w53-poll-tue-crossover",
+  "kind": "poll",
+  "theme": "ivory",
+  "eyebrow": "Crossover 2027",
+  "title": "Where you go cross over?",
+  "footer": "Kova: free health guidance on WhatsApp. Link in bio."
+ },
+ {
+  "name": "w53-poll-thu-burns-quiz",
+  "kind": "poll",
+  "theme": "teal",
+  "eyebrow": "Quiz time",
+  "title": "Burnt by a hot pot or a firework. What goes on it first?",
+  "footer": "Answer tomorrow. Kova is not a doctor. Emergency: call 112."
+ },
+ {
+  "name": "w53-story-wed-crossover-answer",
+  "kind": "story",
+  "theme": "teal",
+  "eyebrow": "Church, party, house or street jam?",
+  "title": "Wherever you cross over, keep Kova close",
+  "body": "Eat before you drink, drink water in between, and never drink and drive.",
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ },
+ {
+  "name": "w53-story-fri-burns-answer",
+  "kind": "story",
+  "theme": "ivory",
+  "eyebrow": "Quiz answer",
+  "title": "Cool running water",
+  "body": "Cool a burn under clean running water for 20 minutes. No butter, oil or toothpaste.",
+  "bullets": [
+   "Large or deep burn? Hospital",
+   "Face or hands? Hospital"
+  ],
+  "footer": "Kova is not a doctor. In an emergency, go to the nearest hospital or call 112."
+ }
+]
