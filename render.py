@@ -7,7 +7,8 @@ Each file in specs/ holds one image or a list of images:
    "footer": "optional small line at the bottom"}
 Output: img/<name>.png (story/poll 1080x1920, post 1080x1350).
 Only missing images are rendered unless --all is passed.
-Also runs every cast_*.py (stick-character scenes drawn with castkit.py).
+Also runs every cast_*.py (stick-character scenes drawn with castkit.py)
+and every reel_*.py (animated Reels, MP4).
 """
 import glob, io, json, os, runpy, sys
 import cairosvg
@@ -101,6 +102,9 @@ def main():
     # use a new image name for any change, since existing images are never redrawn)
     sys.path.insert(0, HERE)
     for path in sorted(glob.glob(os.path.join(HERE, 'cast_*.py'))):
+        runpy.run_path(path)
+    # Reels: each reel_*.py builds silent MP4s into img/ (skips files that already exist)
+    for path in sorted(glob.glob(os.path.join(HERE, 'reel_*.py'))):
         runpy.run_path(path)
 
 
