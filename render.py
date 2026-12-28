@@ -97,7 +97,8 @@ def main():
                 made += 1
                 print('rendered', out)
     print(made, 'image(s) rendered')
-    # illustrated stick-cast images: each cast_*.py draws its own images into img/ (only missing ones)
+    # illustrated stick-cast images: each cast_*.py draws its own images into img/ (only missing ones;
+    # use a new image name for any change, since existing images are never redrawn)
     sys.path.insert(0, HERE)
     for path in sorted(glob.glob(os.path.join(HERE, 'cast_*.py'))):
         runpy.run_path(path)

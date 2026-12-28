@@ -66,10 +66,10 @@ save('w53c-story-sun-back-to-work',im,y)
 # Feed post
 im,d,dk=canvas('post','ivory'); c=INK
 fireworks(d,840,150,90,ORANGE); fireworks(d,980,250,60,'#7FB7AE')
-y=text(d,dk,250,"Crossover night checklist","Cross over safely",bullets=["Eat before you drink","Drink water in between","Never drink and drive","More than a hangover? Confusion, vomiting that won't stop, slow or irregular breathing, or can't be woken: call 112 or go to hospital"],ts=88,bs=46)
+y=text(d,dk,250,"Crossover night checklist","Cross over safely",bullets=["Eat before you drink","Drink water in between","Never drink and drive","More than a hangover? Confusion, vomiting that won't stop, slow or irregular breathing, or can't be woken: call 112 or go to the hospital"],ts=88,bs=46)
 for x,kw in [(300,dict(hair=INK)),(540,dict()),(780,dict(gele=ORANGE))]:
     stick(d,x,1180,0.55,c,la=(-150,-10),ra=(150,10),mouth='smile',**kw)
-save('w53c-post-wed-crossover-checklist',im,y)
+save('w53c-post-wed-crossover-checklist-v2',im,y)
 # Poll Tue crossover
 im,d,dk=canvas('story','ivory'); c=INK
 y=text(d,dk,420,"Crossover 2027","Where you go cross over?",ts=108)
@@ -96,7 +96,7 @@ for x,kw in [(260,dict(hair='#fff')),(500,dict()),(740,dict(gele=ORANGE))]:
 save('w53c-story-wed-crossover-answer',im,y)
 # Answer Fri burns
 im,d,dk=canvas('story','ivory'); c=INK
-y=text(d,dk,400,"Quiz answer","Cool running water","Cool a burn under clean running water for 20 minutes. No butter, oil or toothpaste. Large or deep burn, or face or hands? Hospital.")
+y=text(d,dk,400,"Quiz answer","Cool running water","Cool a burn under clean running water for 20 minutes. No butter, oil or toothpaste. Large or deep burn, or on the face or hands? Go to the hospital.")
 tap(d,760,y+30,TEAL)
 stick(d,520,FEET,0.85,c,la=(-30,-10),ra=(95,-10),mouth='smile',face=0.5)
-save('w53c-story-fri-burns-answer',im,y)
+save('w53c-story-fri-burns-answer-v2',im,y)
