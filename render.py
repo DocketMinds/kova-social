@@ -7,8 +7,9 @@ Each file in specs/ holds one image or a list of images:
    "footer": "optional small line at the bottom"}
 Output: img/<name>.png (story/poll 1080x1920, post 1080x1350).
 Only missing images are rendered unless --all is passed.
+Also runs every cast_*.py (stick-character scenes drawn with castkit.py).
 """
-import glob, io, json, os, sys
+import glob, io, json, os, runpy, sys
 import cairosvg
 from PIL import Image, ImageDraw, ImageFont
 
@@ -96,6 +97,10 @@ def main():
                 made += 1
                 print('rendered', out)
     print(made, 'image(s) rendered')
+    # illustrated stick-cast images: each cast_*.py draws its own images into img/ (only missing ones)
+    sys.path.insert(0, HERE)
+    for path in sorted(glob.glob(os.path.join(HERE, 'cast_*.py'))):
+        runpy.run_path(path)
 
 
 if __name__ == '__main__':
