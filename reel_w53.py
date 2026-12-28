@@ -142,8 +142,8 @@ def sofa(d,x,y,col):
     d.rounded_rectangle((x-40,y-60,x+60,y+190),radius=40,fill=col); d.rounded_rectangle((x+580,y-60,x+680,y+190),radius=40,fill=col)
 def h_hook(t):
     im=bgim(True); d=ImageDraw.Draw(im)
-    y=ctext(d,"POV: crossover don finish",F(96),300,'#fff')
-    if t>0.3: ctext(d,"and your guy no gree wake up",F(96),y+10,ORANGE)
+    y=ctext(d,"POV: Cross over don finish",F(96),300,'#fff')
+    if t>0.3: ctext(d,"and your guy never wake",F(96),y+10,ORANGE)
     sofa(d,170,1330,'#0A4741')
     lying(im,520,1300,'#fff',1.0)
     sh=int(14*math.sin(t*40))
@@ -200,4 +200,4 @@ def build(beats,out):
 IMG=os.path.join(HERE,'img')
 build([(hook,2.2),(myth("Butter?",False),1.1),(myth("Oil?",True),1.1),(myth("Toothpaste?",False),1.3),
        (instead,1.1),(water,3.4),(hospital,2.8),(save,1.8),(end,2.6)], os.path.join(IMG,'w53-reel-mon-burns-myth.mp4'))
-build([(h_hook,2.8),(h_question,1.6),(h_signs,4.6),(h_call,2.8),(h_save,2.0),(end,2.6)], os.path.join(IMG,'w53-reel-fri-more-than-hangover.mp4'))
+build([(h_hook,2.8),(h_question,1.6),(h_signs,4.6),(h_call,2.8),(h_save,2.0),(end,2.6)], os.path.join(IMG,'w53-reel-fri-more-than-hangover-v2.mp4'))
